@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CDV B • Balonmano</title>
+    <meta name="theme-color" content="#0f172a">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="CDV B">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 120'%3E%3Cpath d='M50 5 Q78 8 92 18 L92 60 Q92 94 50 115 Q8 94 8 60 L8 18 Q22 8 50 5 Z' fill='%23fff' stroke='%23cbd5e1' stroke-width='2.5'/%3E%3Cpath d='M50 8 Q74 11 88 20 L88 59 Q88 90 50 110 L50 8 Z' fill='%231d2f6f'/%3E%3Cpath d='M50 8 Q26 11 12 20 L12 59 Q12 90 50 110 L50 8 Z' fill='%23d92b24'/%3E%3Crect x='34' y='10' width='32' height='96' fill='%23fff'/%3E%3Ctext x='50' y='34' text-anchor='middle' font-family='Arial' font-weight='900' font-size='20' fill='%23000'%3EC%3C/text%3E%3Ctext x='50' y='59' text-anchor='middle' font-family='Arial' font-weight='900' font-size='20' fill='%23000'%3ED%3C/text%3E%3Ctext x='50' y='84' text-anchor='middle' font-family='Arial' font-weight='900' font-size='20' fill='%23000'%3EV%3C/text%3E%3Ctext x='50' y='102' text-anchor='middle' font-family='Arial' font-weight='800' font-size='10' fill='%23000'%3E1988%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 120'%3E%3Cpath d='M50 5 Q78 8 92 18 L92 60 Q92 94 50 115 Q8 94 8 60 L8 18 Q22 8 50 5 Z' fill='%23fff' stroke='%23cbd5e1' stroke-width='2.5'/%3E%3Cpath d='M50 8 Q74 11 88 20 L88 59 Q88 90 50 110 L50 8 Z' fill='%231d2f6f'/%3E%3Cpath d='M50 8 Q26 11 12 20 L12 59 Q12 90 50 110 L50 8 Z' fill='%23d92b24'/%3E%3Crect x='34' y='10' width='32' height='96' fill='%23fff'/%3E%3Ctext x='50' y='34' text-anchor='middle' font-family='Arial' font-weight='900' font-size='20' fill='%23000'%3EC%3C/text%3E%3Ctext x='50' y='59' text-anchor='middle' font-family='Arial' font-weight='900' font-size='20' fill='%23000'%3ED%3C/text%3E%3Ctext x='50' y='84' text-anchor='middle' font-family='Arial' font-weight='900' font-size='20' fill='%23000'%3EV%3C/text%3E%3Ctext x='50' y='102' text-anchor='middle' font-family='Arial' font-weight='800' font-size='10' fill='%23000'%3E1988%3C/text%3E%3C/svg%3E">
+    <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22CDV%20B%20Balonmano%22%2C%22short_name%22%3A%22CDV%20B%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%23060911%22%2C%22theme_color%22%3A%22%230f172a%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%2520viewBox%3D%270%25200%2520100%2520120%27%253E%253Cpath%2520d%3D%27M50%25205%2520Q78%25208%252092%252018%2520L92%252060%2520Q92%252094%252050%2520115%2520Q8%252094%25208%252060%2520L8%252018%2520Q22%25208%252050%25205%2520Z%27%2520fill%3D%27%2523fff%27%2520stroke%3D%27%2523cbd5e1%27%2520stroke-width%3D%272.5%27%2F%253E%253Cpath%2520d%3D%27M50%25208%2520Q74%252011%252088%252020%2520L88%252059%2520Q88%252090%252050%2520110%2520L50%25208%2520Z%27%2520fill%3D%27%25231d2f6f%27%2F%253E%253Cpath%2520d%3D%27M50%25208%2520Q26%252011%252012%252020%2520L12%252059%2520Q12%252090%252050%2520110%2520L50%25208%2520Z%27%2520fill%3D%27%2523d92b24%27%2F%253E%253Crect%2520x%3D%2734%27%2520y%3D%2710%27%2520width%3D%2732%27%2520height%3D%2796%27%2520fill%3D%27%2523fff%27%2F%253E%253Ctext%2520x%3D%2750%27%2520y%3D%2734%27%2520text-anchor%3D%27middle%27%2520font-family%3D%27Arial%27%2520font-weight%3D%27900%27%2520font-size%3D%2720%27%2520fill%3D%27%2523000%27%253EC%253C%2Ftext%253E%253Ctext%2520x%3D%2750%27%2520y%3D%2759%27%2520text-anchor%3D%27middle%27%2520font-family%3D%27Arial%27%2520font-weight%3D%27900%27%2520font-size%3D%2720%27%2520fill%3D%27%2523000%27%253ED%253C%2Ftext%253E%253Ctext%2520x%3D%2750%27%2520y%3D%2784%27%2520text-anchor%3D%27middle%27%2520font-family%3D%27Arial%27%2520font-weight%3D%27900%27%2520font-size%3D%2720%27%2520fill%3D%27%2523000%27%253EV%253C%2Ftext%253E%253Ctext%2520x%3D%2750%27%2520y%3D%27102%27%2520text-anchor%3D%27middle%27%2520font-family%3D%27Arial%27%2520font-weight%3D%27800%27%2520font-size%3D%2710%27%2520fill%3D%27%2523000%27%253E1988%253C%2Ftext%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22any%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D">
+    <style>
+        :root {
+            --bg-main: #060911;
+            --bg-panel: #0f172a;
+            --bg-card: #131c31;
+            --border: #233252;
+            --cdv-red: #dc2626;
+            --cdv-blue: #1d4ed8;
+            --cyan: #38bdf8;
+            --gold: #fbbf24;
+            --emerald: #10b981;
+            --amber: #f59e0b;
+            --text: #f8fafc;
+            --muted: #94a3b8;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+        html, body {
+            height: 100dvh;
+            width: 100%;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg-main);
+            color: var(--text);
+            overflow: hidden;
+            user-select: none;
+        }
+        button, input, select { font-family: inherit; color: inherit; }
+        button { cursor: pointer; border: none; background: none; }
+        .hidden { display: none !important; }
+
+        /* ================= PANTALLA 1: PRE-PARTIDO ================= */
+        .setup-screen {
+            display: flex;
+            flex-direction: column;
+            height: 100dvh;
+            width: 100%;
+            background: linear-gradient(180deg, #0f172a 0%, #060911 45%);
+        }
+        .setup-header {
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 12px;
+            background: #0f172a;
+            border-bottom: 1px solid var(--border);
+        }
+        .setup-brand { display: flex; align-items: center; gap: 10px; }
+        .crest-btn {
+            width: 40px; height: 40px; border-radius: 8px;
+            background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.2);
+            padding: 2px; display: flex; align-items: center; justify-content: center; overflow: hidden;
+        }
+        .crest-btn img, .crest-btn svg { width: 100%; height: 100%; object-fit: contain; }
+        .setup-scroll {
+            flex: 1;
+            overflow-y: auto;
+            padding: 10px 10px 84px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 10px;
+        }
+        .card-title {
+            font-size: 12px; font-weight: 800; text-transform: uppercase;
+            letter-spacing: 0.04em; color: #e2e8f0; margin-bottom: 8px;
+            display: flex; align-items: center; justify-content: space-between; gap: 6px;
+        }
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+        .field { display: flex; flex-direction: column; gap: 3px; }
+        .field label { font-size: 10px; font-weight: 700; color: var(--muted); }
+        .field input {
+            background: #060911; border: 1px solid var(--border); border-radius: 8px;
+            padding: 7px 9px; font-size: 13px; font-weight: 700; user-select: text;
+        }
+
+        /* CAMPO DE BALONMANO AZUL PROFESIONAL */
+        .court-wrap {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 1 / 0.92;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 3px solid #f8fafc;
+            background:
+                radial-gradient(ellipse at 50% 0%, rgba(96, 165, 250, 0.45) 0%, rgba(29, 78, 216, 0.1) 55%, rgba(15, 23, 42, 0.45) 100%),
+                linear-gradient(180deg, #1d4ed8 0%, #1e40af 55%, #1e3a8a 100%);
+            box-shadow: 0 10px 26px rgba(0,0,0,0.45);
+        }
+        .court-svg {
+            position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;
+        }
+        .court-slot {
+            position: absolute;
+            transform: translate(-50%, -50%);
+            width: 76px;
+            min-height: 44px;
+            padding: 3px 4px;
+            border-radius: 9px;
+            background: rgba(15, 23, 42, 0.92);
+            border: 2px solid #cbd5e1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            z-index: 3;
+        }
+        .court-slot.gk { border-color: var(--cyan); background: rgba(12, 74, 110, 0.94); }
+        .court-slot.selected { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(251,191,36,0.45); }
+        .court-slot.excluded { border-color: var(--amber); background: rgba(120, 53, 15, 0.95); }
+        .court-slot.expelled { border-color: #ef4444; background: rgba(127, 29, 29, 0.95); }
+        .slot-pos { font-size: 9px; font-weight: 900; color: var(--cyan); line-height: 1; }
+        .slot-name { font-size: 11px; font-weight: 800; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+        .slot-sub { font-size: 9px; font-weight: 700; color: #fde68a; font-variant-numeric: tabular-nums; }
+        .slot-badges { display: flex; gap: 2px; margin-top: 1px; flex-wrap: wrap; justify-content: center; }
+        .badge { font-size: 8px; font-weight: 900; padding: 0 3px; border-radius: 3px; line-height: 1.2; }
+        .b-y { background: #eab308; color: #000; }
+        .b-e { background: #dc2626; color: #fff; }
+        .b-p { background: #0284c7; color: #fff; }
+
+        /* LISTA DE PLANTILLA PRE-PARTIDO */
+        .roster-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 6px;
+        }
+        .roster-chip {
+            background: #0b1222;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 5px 4px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+        .roster-chip.assigned { border-color: var(--emerald); background: rgba(16,185,129,0.16); }
+        .roster-chip.is-nc { opacity: 0.45; }
+        .chip-name { font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+        .chip-nc-btn {
+            font-size: 9px; font-weight: 900; padding: 2px 7px; border-radius: 5px;
+            background: #1e293b; color: #cbd5e1;
+        }
+        .chip-nc-btn.active { background: #dc2626; color: #fff; }
+
+        .setup-footer {
+            position: fixed; bottom: 0; left: 0; right: 0;
+            padding: 10px 12px; background: rgba(15,23,42,0.96);
+            border-top: 1px solid var(--border); z-index: 20;
+        }
+        .btn-primary {
+            width: 100%; padding: 12px; border-radius: 10px;
+            background: linear-gradient(135deg, #ef4444, #b91c1c);
+            color: #fff; font-size: 14px; font-weight: 900;
+            box-shadow: 0 4px 12px rgba(220,38,38,0.4);
+        }
+
+        /* ================= PANTALLA 2: PARTIDO EN VIVO (TV VERTICAL) ================= */
+        .live-screen {
+            display: flex;
+            flex-direction: column;
+            height: 100dvh;
+            width: 100%;
+            overflow: hidden;
+            background: #060911;
+        }
+        .tv-header {
+            flex-shrink: 0;
+            background: linear-gradient(180deg, #1e293b 0%, #0b1120 100%);
+            border-bottom: 2px solid #334155;
+            padding: 6px 8px;
+            position: relative;
+            z-index: 20;
+        }
+        .tv-top-bar {
+            display: flex; align-items: center; justify-content: space-between;
+            margin-bottom: 5px; gap: 6px;
+        }
+        .tv-league-plate {
+            flex: 1; text-align: center;
+            background: linear-gradient(180deg, #334155, #0f172a);
+            border: 1px solid #475569; border-radius: 8px; padding: 2px 8px;
+        }
+        .tv-league-title { font-size: 10px; font-weight: 900; letter-spacing: 0.06em; color: #f8fafc; }
+        .tv-league-sub { font-size: 9px; font-weight: 700; color: #cbd5e1; }
+        .tool-btn {
+            padding: 5px 8px; border-radius: 7px; font-size: 11px; font-weight: 800;
+            background: #1e293b; border: 1px solid #475569; color: #fff; white-space: nowrap;
+        }
+        .wa-tab-btn {
+            padding: 4px 8px; border-radius: 7px; font-size: 10px; font-weight: 900;
+            background: #1e293b; border: 1px solid #475569; color: #cbd5e1; white-space: nowrap;
+        }
+        .wa-tab-btn.active {
+            background: #16a34a; border-color: #4ade80; color: #fff;
+        }
+        .docs-dropdown { position: relative; }
+        .docs-menu {
+            position: absolute; right: 0; top: 105%; width: 225px;
+            background: #0f172a; border: 1px solid #475569; border-radius: 10px;
+            padding: 6px; display: flex; flex-direction: column; gap: 4px;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.65); z-index: 50;
+        }
+        .docs-menu button {
+            text-align: left; padding: 8px 10px; border-radius: 7px;
+            font-size: 12px; font-weight: 800; background: #1e293b; color: #f8fafc;
+        }
+        .docs-menu button:hover { background: #334155; }
+
+        .tv-board {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5px;
+        }
+        .tv-clock-box {
+            grid-column: 1 / -1;
+            display: flex; align-items: center; justify-content: space-between;
+            background: #020617; border: 1px solid #475569; border-radius: 9px;
+            padding: 4px 8px; gap: 6px;
+        }
+        .tv-clock-digits {
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 24px; font-weight: 900; color: #fde68a;
+            text-shadow: 0 0 8px rgba(251,191,36,0.5);
+        }
+        .tv-clock-btns { display: flex; align-items: center; gap: 4px; }
+        .btn-mult {
+            background: #1e3a8a; border: 1px solid #60a5fa; color: #fff;
+            font-size: 11px; font-weight: 900; padding: 4px 7px; border-radius: 6px;
+        }
+        .btn-play {
+            background: var(--emerald); color: #022c22; font-size: 11px; font-weight: 900;
+            padding: 4px 9px; border-radius: 6px;
+        }
+        .btn-play.paused { background: var(--amber); color: #451a03; }
+
+        .tv-team-panel {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 5px 8px; border-radius: 9px; gap: 6px;
+            background: linear-gradient(135deg, #172554, #0f172a);
+            border: 1px solid rgba(251,191,36,0.45);
+        }
+        .tv-team-panel.rival {
+            background: linear-gradient(135deg, #0f172a, #0c4a6e);
+            border-color: rgba(56,189,248,0.45);
+        }
+        .tv-team-name {
+            font-size: 11px; font-weight: 900; line-height: 1.1; color: #fff;
+            word-break: break-word;
+        }
+        .tv-big-score {
+            font-size: 34px; font-weight: 900; line-height: 1;
+            color: #fef08a; text-shadow: 0 0 12px rgba(251,191,36,0.55);
+            font-variant-numeric: tabular-nums;
+        }
+        .tv-team-panel.rival .tv-big-score {
+            color: #bae6fd; text-shadow: 0 0 12px rgba(56,189,248,0.55);
+        }
+        .tv-stats-bar {
+            margin-top: 5px;
+            display: flex; justify-content: space-around; align-items: center;
+            background: #020617; border: 1px solid #334155; border-radius: 7px;
+            padding: 3px 6px; font-size: 10px; font-weight: 800; color: #cbd5e1;
+        }
+
+        .live-main {
+            flex: 1;
+            min-height: 0;
+            padding: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        #liveCourt {
+            width: 100%;
+            height: 100%;
+            max-height: 100%;
+            aspect-ratio: auto;
+        }
+
+        /* MODALES */
+        .modal-backdrop {
+            position: fixed; inset: 0; background: rgba(0,0,0,0.78);
+            display: none; align-items: center; justify-content: center;
+            padding: 14px; z-index: 60;
+        }
+        .modal-backdrop.open { display: flex; }
+        .modal-box {
+            width: 100%; max-width: 480px; max-height: 85dvh;
+            background: #0f172a; border: 1px solid #475569; border-radius: 14px;
+            display: flex; flex-direction: column; overflow: hidden;
+        }
+        .modal-header {
+            padding: 10px 14px; border-bottom: 1px solid #334155;
+            display: flex; align-items: center; justify-content: space-between;
+        }
+        .modal-title { font-size: 14px; font-weight: 900; }
+        .modal-close { font-size: 16px; font-weight: 900; padding: 2px 6px; color: #cbd5e1; }
+        .modal-body { padding: 12px 14px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+        .action-btn {
+            width: 100%; padding: 11px 12px; border-radius: 10px;
+            font-size: 13px; font-weight: 900; text-align: left;
+            background: #1e293b; border: 1px solid #334155; color: #fff;
+        }
+        .action-btn.blue { background: #0284c7; border-color: #38bdf8; }
+        .action-btn.yellow { background: #eab308; color: #000; border-color: #fde047; }
+        .action-btn.red { background: #dc2626; border-color: #f87171; }
+        .action-btn.green { background: #059669; border-color: #34d399; }
+
+        .toast {
+            position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+            background: var(--emerald); color: #fff; padding: 8px 14px;
+            border-radius: 10px; font-size: 12px; font-weight: 800;
+            opacity: 0; pointer-events: none; transition: opacity 0.2s; z-index: 80;
+            white-space: nowrap;
+        }
+        .toast.show { opacity: 1; }
+
+        /* ================= PANTALLA 3: ESTADÍSTICAS FINALES ================= */
+        .stats-screen {
+            display: flex;
+            flex-direction: column;
+            height: 100dvh;
+            width: 100%;
+            background: linear-gradient(180deg, #0f172a 0%, #060911 45%);
+            overflow: hidden;
+        }
+        .stats-scroll {
+            flex: 1;
+            overflow-y: auto;
+            padding: 10px 10px 90px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .stats-table-wrap {
+            width: 100%;
+            overflow-x: auto;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: var(--bg-card);
+        }
+        .stats-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 11px;
+            font-variant-numeric: tabular-nums;
+            text-align: center;
+        }
+        .stats-table th {
+            background: #1e3a8a;
+            color: #fff;
+            font-weight: 900;
+            padding: 7px 4px;
+            white-space: nowrap;
+            border-bottom: 1px solid #334155;
+        }
+        .stats-table td {
+            padding: 6px 4px;
+            border-bottom: 1px solid rgba(51, 65, 85, 0.55);
+            color: #f8fafc;
+            font-weight: 700;
+        }
+        .stats-table tr:nth-child(even) td {
+            background: rgba(15, 23, 42, 0.55);
+        }
+        .stats-table td.name-col, .stats-table th.name-col {
+            text-align: right;
+            padding-right: 8px;
+            white-space: nowrap;
+        }
+        .stats-table tr.is-nc td {
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <!-- ================= PANTALLA 1: PRE-PARTIDO ================= -->
+    <div id="setupScreen" class="setup-screen">
+        <header class="setup-header">
+            <div class="setup-brand">
+                <div class="crest-btn">
+                    <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50 5 Q78 8 92 18 L92 60 Q92 94 50 115 Q8 94 8 60 L8 18 Q22 8 50 5 Z" fill="#fff" stroke="#cbd5e1" stroke-width="2.5"/>
+                        <path d="M50 8 Q74 11 88 20 L88 59 Q88 90 50 110 L50 8 Z" fill="#1d2f6f"/>
+                        <path d="M50 8 Q26 11 12 20 L12 59 Q12 90 50 110 L50 8 Z" fill="#d92b24"/>
+                        <rect x="34" y="10" width="32" height="96" fill="#fff"/>
+                        <text x="50" y="34" text-anchor="middle" font-weight="900" font-size="20" fill="#000">C</text>
+                        <text x="50" y="59" text-anchor="middle" font-weight="900" font-size="20" fill="#000">D</text>
+                        <text x="50" y="84" text-anchor="middle" font-weight="900" font-size="20" fill="#000">V</text>
+                        <text x="50" y="102" text-anchor="middle" font-weight="800" font-size="10" fill="#000">1988</text>
+                    </svg>
+                </div>
+                <div>
+                    <div style="font-size:10px;font-weight:700;color:#94a3b8;text-transform:uppercase;">CDV B • Balonmano</div>
+                    <h1 style="font-size:16px;font-weight:900;">Pre-Partido y 7 Iniciales</h1>
+                </div>
+            </div>
+            <button type="button" class="tool-btn" onclick="openHistoryModal()">📂 Historial</button>
+        </header>
+
+        <div class="setup-scroll">
+            <div class="card">
+                <div class="card-title">📋 Datos del Partido</div>
+                <div class="form-grid">
+                    <div class="field">
+                        <label>Jornada</label>
+                        <input id="inMatchday" type="number" min="1" value="1" oninput="syncSetup()">
+                    </div>
+                    <div class="field">
+                        <label>Fecha</label>
+                        <input id="inDate" type="date" oninput="syncSetup()">
+                    </div>
+                    <div class="field">
+                        <label>Equipo Rival</label>
+                        <input id="inRival" type="text" placeholder="Ej. Virgen de Europa" oninput="syncSetup()">
+                    </div>
+                    <div class="field">
+                        <label>Campo de Juego</label>
+                        <input id="inVenue" type="text" placeholder="Ej. Pabellón CDV" oninput="syncSetup()">
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-title">
+                    <span>🟦 Medio Campo Azul (7 Iniciales)</span>
+                    <span id="slotHint" style="font-size:10px;color:var(--gold);">Toca un puesto</span>
+                </div>
+                <div id="setupCourt" class="court-wrap"></div>
+            </div>
+
+            <div class="card">
+                <div class="card-title">
+                    <span>👥 Plantilla (pulsa para asignar o marcar NC)</span>
+                </div>
+                <div id="setupRoster" class="roster-grid"></div>
+            </div>
+        </div>
+
+        <footer class="setup-footer">
+            <button type="button" class="btn-primary" onclick="startMatch()">Iniciar Partido ▶</button>
+        </footer>
+    </div>
+
+    <!-- ================= PANTALLA 2: PARTIDO EN VIVO ================= -->
+    <div id="liveScreen" class="live-screen hidden">
+        <header class="tv-header">
+            <div class="tv-top-bar">
+                <button type="button" class="tool-btn" onclick="goSetup()">← Pre</button>
+                <div class="tv-league-plate">
+                    <div class="tv-league-title">LIGA DE MADRID</div>
+                    <div id="tvSub" class="tv-league-sub">JORNADA 1 • 1ª PARTE</div>
+                </div>
+                <button type="button" id="btnWaGoals" class="wa-tab-btn" onclick="toggleWaGoals()" title="Activar/desactivar envío automático de cada gol a WhatsApp">📲 WA Gol: OFF</button>
+                <div class="docs-dropdown">
+                    <button type="button" class="tool-btn" onclick="toggleDocs(event)">⋮ Opciones</button>
+                    <div id="docsMenu" class="docs-menu hidden">
+                        <button type="button" style="background:#16a34a;" onclick="sendScoreToWhatsApp()">📲 Enviar Minuto y Resultado</button>
+                        <button type="button" onclick="goStats()">📊 Ver Estadísticas</button>
+                        <button type="button" onclick="openSeasonModal()">📈 Acumulado Temporada</button>
+                        <button type="button" onclick="openHistoryModal()">📂 Ver Historial</button>
+                        <button type="button" style="background:#059669;" onclick="saveAndNextMatchday()">💾 Guardar y Siguiente Jornada</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tv-board">
+                <div class="tv-clock-box">
+                    <span id="tvClock" class="tv-clock-digits">00:00</span>
+                    <div class="tv-clock-btns">
+                        <button type="button" class="tool-btn" onclick="toggleHalf()" id="btnHalf">1ª</button>
+                        <button type="button" class="btn-mult" onclick="cycleMultiplier()" id="btnMult">x1</button>
+                        <button type="button" class="btn-play" onclick="toggleTimer()" id="btnPlay">▶ Iniciar</button>
+                    </div>
+                </div>
+                <div class="tv-team-panel" onclick="openGoalModal()" title="Pulsa para sumar gol de CDV B">
+                    <div class="tv-team-name">C.D.V. B</div>
+                    <div id="scoreCDV" class="tv-big-score">0</div>
+                </div>
+                <div class="tv-team-panel rival" onclick="addRivalGoal()" title="Pulsa para sumar gol rival">
+                    <div id="scoreRival" class="tv-big-score">0</div>
+                    <div id="tvRivalName" class="tv-team-name" style="text-align:right;">RIVAL</div>
+                </div>
+            </div>
+
+            <div class="tv-stats-bar">
+                <span id="statGoals">GOLES: 0</span>
+                <span id="statAst">ASIST: 0</span>
+                <span id="stat7m">7M: 0/0</span>
+                <span id="statSaves">PARADAS: 0</span>
+            </div>
+        </header>
+
+        <main class="live-main">
+            <div id="liveCourt" class="court-wrap"></div>
+        </main>
+    </div>
+
+    <!-- ================= PANTALLA 3: ESTADÍSTICAS FINALES ================= -->
+    <div id="statsScreen" class="stats-screen hidden">
+        <header class="setup-header">
+            <div class="setup-brand">
+                <div class="crest-btn">
+                    <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50 5 Q78 8 92 18 L92 60 Q92 94 50 115 Q8 94 8 60 L8 18 Q22 8 50 5 Z" fill="#fff" stroke="#cbd5e1" stroke-width="2.5"/>
+                        <path d="M50 8 Q74 11 88 20 L88 59 Q88 90 50 110 L50 8 Z" fill="#1d2f6f"/>
+                        <path d="M50 8 Q26 11 12 20 L12 59 Q12 90 50 110 L50 8 Z" fill="#d92b24"/>
+                        <rect x="34" y="10" width="32" height="96" fill="#fff"/>
+                        <text x="50" y="34" text-anchor="middle" font-weight="900" font-size="20" fill="#000">C</text>
+                        <text x="50" y="59" text-anchor="middle" font-weight="900" font-size="20" fill="#000">D</text>
+                        <text x="50" y="84" text-anchor="middle" font-weight="900" font-size="20" fill="#000">V</text>
+                        <text x="50" y="102" text-anchor="middle" font-weight="800" font-size="10" fill="#000">1988</text>
+                    </svg>
+                </div>
+                <div>
+                    <div id="statsSubtitle" style="font-size:10px;font-weight:700;color:#94a3b8;text-transform:uppercase;">Final del Partido • Jornada 1</div>
+                    <h1 id="statsFinalScore" style="font-size:16px;font-weight:900;color:#fde68a;">C.D.V. B 0 - 0 RIVAL</h1>
+                </div>
+            </div>
+            <button type="button" class="tool-btn" onclick="goLiveFromStats()">← Pista</button>
+        </header>
+
+        <div class="stats-scroll">
+            <div class="card">
+                <div class="card-title">
+                    <span>📊 Estadísticas de Todas las Jugadoras</span>
+                    <button type="button" class="tool-btn" onclick="openSeasonModal()">📈 Temporada</button>
+                </div>
+                <div class="stats-table-wrap">
+                    <table class="stats-table">
+                        <thead>
+                            <tr>
+                                <th>MIN</th>
+                                <th>G</th>
+                                <th>AS</th>
+                                <th>AM</th>
+                                <th>EX</th>
+                                <th>7M (F/A)</th>
+                                <th>PAR</th>
+                                <th class="name-col">JUGADORA</th>
+                            </tr>
+                        </thead>
+                        <tbody id="statsTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <footer class="setup-footer">
+            <button type="button" class="btn-primary" style="background:linear-gradient(135deg,#059669,#047857);" onclick="saveAndNextMatchday()">💾 Guardar y Siguiente Jornada</button>
+        </footer>
+    </div>
+
+    <!-- ================= MODALES ================= -->
+    <div id="goalModal" class="modal-backdrop">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 class="modal-title">⚽ Gol de C.D.V. B</h3>
+                <button type="button" class="modal-close" onclick="closeModal('goalModal')">✕</button>
+            </div>
+            <div id="goalModalBody" class="modal-body"></div>
+        </div>
+    </div>
+
+    <div id="actionModal" class="modal-backdrop">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 id="actionTitle" class="modal-title">Acción</h3>
+                <button type="button" class="modal-close" onclick="closeModal('actionModal')">✕</button>
+            </div>
+            <div id="actionBody" class="modal-body"></div>
+        </div>
+    </div>
+
+    <div id="historyModal" class="modal-backdrop">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 class="modal-title">📂 Historial de Jornadas</h3>
+                <button type="button" class="modal-close" onclick="closeModal('historyModal')">✕</button>
+            </div>
+            <div id="historyBody" class="modal-body"></div>
+        </div>
+    </div>
+
+    <div id="seasonModal" class="modal-backdrop">
+        <div class="modal-box" style="max-width:560px;">
+            <div class="modal-header">
+                <h3 class="modal-title">📈 Acumulado de Temporada</h3>
+                <button type="button" class="modal-close" onclick="closeModal('seasonModal')">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="stats-table-wrap">
+                    <table class="stats-table">
+                        <thead>
+                            <tr>
+                                <th>PJ</th>
+                                <th>MIN</th>
+                                <th>G</th>
+                                <th>AS</th>
+                                <th>AM</th>
+                                <th>EX</th>
+                                <th>7M (F/A)</th>
+                                <th>PAR</th>
+                                <th class="name-col">JUGADORA</th>
+                            </tr>
+                        </thead>
+                        <tbody id="seasonTableBody"></tbody>
+                    </table>
+                </div>
+                <button type="button" class="action-btn blue" style="text-align:center;" onclick="downloadSeasonCSV()">⬇️ Descargar CSV Temporada</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast">Listo</div>
+
+    <script>
+        /* =========================================================
+           DATOS, CONSTANTES Y ESTADO
+           ========================================================= */
+        var STORAGE_KEY = 'cdv_b_clean_state_v3';
+        var HISTORY_KEY = 'cdv_b_clean_history_v3';
+        var HALF_SEC = 25 * 60;
+        var EXCL_SEC = 120;
+        var MULTIPLIERS = [1, 2, 5, 10, 20, 30, 60];
+
+        var POSITIONS = [
+            { key: 'PO', label: 'PO', x: 50, y: 15, isGK: true },
+            { key: 'EI', label: 'EI', x: 15, y: 40 },
+            { key: 'ED', label: 'ED', x: 85, y: 40 },
+            { key: 'LI', label: 'LI', x: 26, y: 66 },
+            { key: 'PI', label: 'PI', x: 50, y: 46 },
+            { key: 'LD', label: 'LD', x: 74, y: 66 },
+            { key: 'CE', label: 'CE', x: 50, y: 84 }
+        ];
+
+        var ROSTER = [
+            'Aisha','Ángela','Arena','Daniela','Elena','Iratxe',
+            'Isabela','Lara','Lua','Mara','Martina','Miranda',
+            'Paula','Romina','Sara','Sofía','Triana','Valeria'
+        ];
+
+        var state = null;
+        var matchHistory = [];
+        var selectedSlot = 'PO';
+        var activePlayerId = null;
+        var pendingScorerId = null;
+        var timerId = null;
+        var toastId = null;
+
+        function pad2(n) { return n < 10 ? '0' + n : String(n); }
+        function fmt(sec) {
+            var s = Math.max(0, Math.floor(sec || 0));
+            return pad2(Math.floor(s / 60)) + ':' + pad2(s % 60);
+        }
+        function todayISO() {
+            var d = new Date();
+            return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+        }
+
+        function createState(matchdayNum) {
+            var players = ROSTER.map(function(name, i) {
+                return {
+                    id: i, name: name, nc: false,
+                    goals: 0, assists: 0, yellow: 0, exclusions: 0,
+                    exclTimer: 0, expelled: false,
+                    p7Goals: 0, p7Miss: 0, saves: 0, secPlayed: 0
+                };
+            });
+            return {
+                screen: 'setup',
+                matchday: matchdayNum || 1,
+                date: todayISO(),
+                rival: 'RIVAL',
+                venue: 'Pabellón CDV',
+                rivalScore: 0,
+                ownGoals: 0,
+                half: 1,
+                elapsed: 0,
+                running: false,
+                multIndex: 0,
+                waGoals: false,
+                slots: { PO: 11, EI: 0, ED: 1, LI: 2, PI: 3, LD: 4, CE: 5 },
+                players: players
+            };
+        }
+
+        function save() {
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+        }
+        function load() {
+            try {
+                var raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    var parsed = JSON.parse(raw);
+                    if (parsed && parsed.players && parsed.slots) {
+                        parsed.running = false;
+                        return parsed;
+                    }
+                }
+            } catch (e) {}
+            return createState(1);
+        }
+        function saveHistory() {
+            try { localStorage.setItem(HISTORY_KEY, JSON.stringify(matchHistory)); } catch (e) {}
+        }
+        function loadHistory() {
+            try {
+                var raw = localStorage.getItem(HISTORY_KEY);
+                if (raw) return JSON.parse(raw) || [];
+            } catch (e) {}
+            return [];
+        }
+
+        function toast(msg, color) {
+            var el = document.getElementById('toast');
+            el.textContent = msg;
+            el.style.background = color || '#059669';
+            el.classList.add('show');
+            clearTimeout(toastId);
+            toastId = setTimeout(function() { el.classList.remove('show'); }, 2200);
+        }
+
+        function toggleWaGoals() {
+            state.waGoals = !state.waGoals;
+            save();
+            renderLive();
+            toast(state.waGoals ? 'Envío de goles por WhatsApp: ON' : 'Envío de goles por WhatsApp: OFF', state.waGoals ? '#16a34a' : '#475569');
+        }
+
+        function sendGoalToWhatsApp(teamLabel, scorerName, assistName, extra) {
+            if (!state.waGoals) return;
+            var msg = '⚽ *GOL de ' + teamLabel + '* (J' + state.matchday + ' • ' + state.half + 'ª Parte ' + fmt(state.elapsed) + ')\n';
+            msg += 'Marcador: *C.D.V. B ' + totalCDVGoals() + ' - ' + state.rivalScore + ' ' + state.rival + '*';
+            if (scorerName) msg += '\nGoleadora: *' + scorerName + '*';
+            if (assistName) msg += '\nAsistencia: *' + assistName + '*';
+            if (extra) msg += '\n' + extra;
+            var url = 'https://wa.me/?text=' + encodeURIComponent(msg);
+            window.open(url, '_blank');
+        }
+
+        function sendScoreToWhatsApp() {
+            var m = document.getElementById('docsMenu');
+            if (m) m.classList.add('hidden');
+            var msg = '⏱️ *Minuto ' + fmt(state.elapsed) + ' (' + state.half + 'ª Parte)* • Jornada ' + state.matchday + '\n';
+            msg += 'Marcador: *C.D.V. B ' + totalCDVGoals() + ' - ' + state.rivalScore + ' ' + state.rival + '*';
+            var url = 'https://wa.me/?text=' + encodeURIComponent(msg);
+            window.open(url, '_blank');
+        }
+
+        function courtSVG() {
+            return '<svg class="court-svg" viewBox="0 0 100 100" preserveAspectRatio="none">' +
+                '<rect x="38" y="0" width="24" height="5" fill="rgba(255,255,255,0.22)" stroke="#fff" stroke-width="1"/>' +
+                '<path d="M 10 0 A 40 34 0 0 0 90 0" fill="rgba(14, 165, 233, 0.35)" stroke="#fff" stroke-width="1.2"/>' +
+                '<path d="M 0 22 A 54 50 0 0 0 100 22" fill="none" stroke="#fff" stroke-width="0.9" stroke-dasharray="3 2.5"/>' +
+                '<line x1="46" y1="36" x2="54" y2="36" stroke="#fff" stroke-width="1.2"/>' +
+                '<line x1="47" y1="22" x2="53" y2="22" stroke="#fff" stroke-width="0.9"/>' +
+                '<text x="50" y="64" text-anchor="middle" fill="rgba(255,255,255,0.14)" font-size="14" font-weight="900">CDV B</text>' +
+            '</svg>';
+        }
+
+        /* =========================================================
+           PANTALLA 1: PRE-PARTIDO
+           ========================================================= */
+        function syncSetup() {
+            state.matchday = parseInt(document.getElementById('inMatchday').value, 10) || 1;
+            state.date = document.getElementById('inDate').value || todayISO();
+            state.rival = (document.getElementById('inRival').value || '').trim() || 'RIVAL';
+            state.venue = (document.getElementById('inVenue').value || '').trim() || 'Pabellón CDV';
+            save();
+        }
+
+        function renderSetup() {
+            document.getElementById('inMatchday').value = state.matchday;
+            document.getElementById('inDate').value = state.date;
+            document.getElementById('inRival').value = state.rival === 'RIVAL' ? '' : state.rival;
+            document.getElementById('inVenue').value = state.venue;
+            document.getElementById('slotHint').textContent = 'Puesto: ' + selectedSlot;
+
+            var court = document.getElementById('setupCourt');
+            var html = courtSVG();
+            POSITIONS.forEach(function(pos) {
+                var pid = state.slots[pos.key];
+                var p = (pid !== null && state.players[pid]) ? state.players[pid] : null;
+                var cls = 'court-slot' + (pos.isGK ? ' gk' : '') + (selectedSlot === pos.key ? ' selected' : '');
+                html += '<div class="' + cls + '" style="left:' + pos.x + '%;top:' + pos.y + '%;" onclick="selectSlot(\'' + pos.key + '\')">' +
+                    '<div class="slot-pos">' + pos.label + '</div>' +
+                    '<div class="slot-name">' + (p ? p.name : 'Vacío') + '</div>' +
+                '</div>';
+            });
+            court.innerHTML = html;
+
+            var assignedIds = Object.keys(state.slots).map(function(k) { return state.slots[k]; });
+            var rosterEl = document.getElementById('setupRoster');
+            rosterEl.innerHTML = state.players.map(function(p) {
+                var isAssigned = assignedIds.indexOf(p.id) !== -1;
+                return '<div class="roster-chip ' + (isAssigned ? 'assigned' : '') + (p.nc ? ' is-nc' : '') + '" onclick="assignToSlot(' + p.id + ')">' +
+                    '<span class="chip-name">' + p.name + '</span>' +
+                    '<button type="button" class="chip-nc-btn ' + (p.nc ? 'active' : '') + '" onclick="toggleNC(event,' + p.id + ')">' + (p.nc ? 'NC ✓' : 'NC') + '</button>' +
+                '</div>';
+            }).join('');
+        }
+
+        function selectSlot(key) {
+            selectedSlot = key;
+            renderSetup();
+        }
+
+        function toggleNC(ev, id) {
+            ev.stopPropagation();
+            var p = state.players[id];
+            p.nc = !p.nc;
+            if (p.nc) {
+                Object.keys(state.slots).forEach(function(k) {
+                    if (state.slots[k] === id) state.slots[k] = null;
+                });
+            }
+            save();
+            renderSetup();
+        }
+
+        function assignToSlot(id) {
+            var p = state.players[id];
+            if (p.nc) { toast(p.name + ' está No Convocada', '#dc2626'); return; }
+            Object.keys(state.slots).forEach(function(k) {
+                if (state.slots[k] === id) state.slots[k] = null;
+            });
+            state.slots[selectedSlot] = id;
+            save();
+            renderSetup();
+        }
+
+        function startMatch() {
+            syncSetup();
+            state.screen = 'live';
+            save();
+            applyScreen();
+            renderLive();
+        }
+
+        function goSetup() {
+            pauseTimer();
+            state.screen = 'setup';
+            save();
+            applyScreen();
+            renderSetup();
+        }
+
+        function applyScreen() {
+            document.getElementById('setupScreen').classList.toggle('hidden', state.screen !== 'setup');
+            document.getElementById('liveScreen').classList.toggle('hidden', state.screen !== 'live');
+            document.getElementById('statsScreen').classList.toggle('hidden', state.screen !== 'stats');
+        }
+
+        function goStats() {
+            pauseTimer();
+            state.screen = 'stats';
+            save();
+            applyScreen();
+            renderStats();
+        }
+
+        function goLiveFromStats() {
+            state.screen = 'live';
+            save();
+            applyScreen();
+            renderLive();
+        }
+
+        function renderStats() {
+            document.getElementById('statsSubtitle').textContent = 'Final del Partido • Jornada ' + state.matchday + ' • ' + state.date;
+            document.getElementById('statsFinalScore').textContent = 'C.D.V. B ' + totalCDVGoals() + ' - ' + state.rivalScore + ' ' + state.rival;
+            var tbody = document.getElementById('statsTableBody');
+            tbody.innerHTML = state.players.map(function(p) {
+                var status = p.nc ? ' (NC)' : (p.expelled ? ' (EXP)' : '');
+                return '<tr class="' + (p.nc ? 'is-nc' : '') + '">' +
+                    '<td>' + fmt(p.secPlayed) + '</td>' +
+                    '<td>' + p.goals + '</td>' +
+                    '<td>' + p.assists + '</td>' +
+                    '<td>' + p.yellow + '</td>' +
+                    '<td>' + p.exclusions + '</td>' +
+                    '<td>' + p.p7Miss + '/' + p.p7Goals + '</td>' +
+                    '<td>' + p.saves + '</td>' +
+                    '<td class="name-col">' + p.name + status + '</td>' +
+                '</tr>';
+            }).join('');
+        }
+
+        /* =========================================================
+           PANTALLA 2: PARTIDO EN VIVO Y CRONÓMETRO
+           ========================================================= */
+        function totalCDVGoals() {
+            var total = state.ownGoals || 0;
+            state.players.forEach(function(p) { total += (p.goals || 0); });
+            return total;
+        }
+
+        function renderLive() {
+            document.getElementById('tvSub').textContent = 'JORNADA ' + state.matchday + ' • ' + state.half + 'ª PARTE';
+            document.getElementById('tvClock').textContent = fmt(state.elapsed);
+            document.getElementById('btnHalf').textContent = state.half + 'ª';
+            document.getElementById('btnMult').textContent = 'x' + (MULTIPLIERS[state.multIndex] || 1);
+            var waBtn = document.getElementById('btnWaGoals');
+            if (waBtn) {
+                waBtn.textContent = state.waGoals ? '📲 WA Gol: ON' : '📲 WA Gol: OFF';
+                waBtn.classList.toggle('active', Boolean(state.waGoals));
+            }
+            var playBtn = document.getElementById('btnPlay');
+            playBtn.textContent = state.running ? '⏸ Pausar' : '▶ Iniciar';
+            playBtn.classList.toggle('paused', state.running);
+
+            document.getElementById('scoreCDV').textContent = totalCDVGoals();
+            document.getElementById('scoreRival').textContent = state.rivalScore;
+            document.getElementById('tvRivalName').textContent = state.rival;
+
+            var totalAst = 0, totalP7G = 0, totalP7M = 0, totalSaves = 0;
+            state.players.forEach(function(p) {
+                totalAst += (p.assists || 0);
+                totalP7G += (p.p7Goals || 0);
+                totalP7M += (p.p7Miss || 0);
+                totalSaves += (p.saves || 0);
+            });
+            document.getElementById('statGoals').textContent = 'GOLES: ' + totalCDVGoals();
+            document.getElementById('statAst').textContent = 'ASIST: ' + totalAst;
+            document.getElementById('stat7m').textContent = '7M: ' + totalP7G + '/' + (totalP7G + totalP7M);
+            document.getElementById('statSaves').textContent = 'PARADAS: ' + totalSaves;
+
+            var court = document.getElementById('liveCourt');
+            var html = courtSVG();
+            POSITIONS.forEach(function(pos) {
+                var pid = state.slots[pos.key];
+                var p = (pid !== null && state.players[pid]) ? state.players[pid] : null;
+                var cls = 'court-slot' + (pos.isGK ? ' gk' : '');
+                if (p) {
+                    if (p.expelled) cls += ' expelled';
+                    else if (p.exclTimer > 0) cls += ' excluded';
+                }
+                var badges = '';
+                if (p) {
+                    if (p.yellow > 0) badges += '<span class="badge b-y">' + p.yellow + 'A</span>';
+                    if (p.expelled) badges += '<span class="badge b-e">EXP</span>';
+                    else if (p.exclTimer > 0) badges += '<span class="badge b-e">' + fmt(p.exclTimer) + '</span>';
+                    if (pos.isGK && p.saves > 0) badges += '<span class="badge b-p">P:' + p.saves + '</span>';
+                }
+                html += '<div class="' + cls + '" style="left:' + pos.x + '%;top:' + pos.y + '%;" onclick="openPlayerAction(\'' + pos.key + '\')">' +
+                    '<div class="slot-pos">' + pos.label + '</div>' +
+                    '<div class="slot-name">' + (p ? p.name : 'Vacío') + '</div>' +
+                    '<div class="slot-sub">' + (p ? fmt(p.secPlayed) : '--:--') + '</div>' +
+                    (badges ? '<div class="slot-badges">' + badges + '</div>' : '') +
+                '</div>';
+            });
+            court.innerHTML = html;
+        }
+
+        function tick() {
+            var mult = MULTIPLIERS[state.multIndex] || 1;
+            var remaining = HALF_SEC - state.elapsed;
+            var step = Math.min(mult, remaining);
+            if (step <= 0) {
+                pauseTimer();
+                return;
+            }
+            state.elapsed += step;
+
+            var onCourt = Object.keys(state.slots).map(function(k) { return state.slots[k]; });
+            state.players.forEach(function(p) {
+                var isOn = onCourt.indexOf(p.id) !== -1;
+                if (isOn && !p.nc && !p.expelled && p.exclTimer <= 0) {
+                    p.secPlayed += step;
+                }
+                if (p.exclTimer > 0) {
+                    p.exclTimer = Math.max(0, p.exclTimer - step);
+                }
+            });
+
+            if (state.elapsed >= HALF_SEC) {
+                pauseTimer();
+                if (state.half === 1) {
+                    state.half = 2;
+                    state.elapsed = 0;
+                    toast('Fin 1ª parte. Listo para iniciar 2ª parte', '#0284c7');
+                } else {
+                    toast('Final del partido. Mostrando estadísticas', '#059669');
+                    goStats();
+                    return;
+                }
+            }
+            save();
+            renderLive();
+        }
+
+        function toggleTimer() {
+            if (state.running) {
+                pauseTimer();
+            } else {
+                state.running = true;
+                timerId = setInterval(tick, 1000);
+                renderLive();
+                save();
+            }
+        }
+
+        function pauseTimer() {
+            state.running = false;
+            if (timerId) { clearInterval(timerId); timerId = null; }
+            if (state.screen === 'live') renderLive();
+            save();
+        }
+
+        function toggleHalf() {
+            pauseTimer();
+            state.half = state.half === 1 ? 2 : 1;
+            state.elapsed = 0;
+            save();
+            renderLive();
+        }
+
+        function cycleMultiplier() {
+            state.multIndex = (state.multIndex + 1) % MULTIPLIERS.length;
+            save();
+            renderLive();
+        }
+
+        function addRivalGoal() {
+            state.rivalScore++;
+            save();
+            renderLive();
+            toast('+1 Gol ' + state.rival, '#0284c7');
+            sendGoalToWhatsApp(state.rival, null, null, null);
+        }
+
+        function openGoalModal() {
+            var onCourt = Object.keys(state.slots)
+                .map(function(k) { return state.slots[k]; })
+                .filter(function(id) { return id !== null && state.players[id]; })
+                .map(function(id) { return state.players[id]; });
+
+            var html = '<div style="font-size:12px;color:#94a3b8;">¿Quién ha marcado?</div>';
+            html += onCourt.map(function(p) {
+                return '<button type="button" class="action-btn green" onclick="pickScorer(' + p.id + ')">' + p.name + '</button>';
+            }).join('');
+            html += '<button type="button" class="action-btn red" onclick="pickScorer(-1)">En propia puerta</button>';
+            document.getElementById('goalModalBody').innerHTML = html;
+            document.getElementById('goalModal').classList.add('open');
+        }
+
+        function pickScorer(id) {
+            pendingScorerId = id;
+            if (id === -1) {
+                state.ownGoals = (state.ownGoals || 0) + 1;
+                closeModal('goalModal');
+                save();
+                renderLive();
+                toast('Gol en propia puerta', '#059669');
+                sendGoalToWhatsApp('C.D.V. B', 'En propia puerta', null, null);
+                return;
+            }
+            var onCourt = Object.keys(state.slots)
+                .map(function(k) { return state.slots[k]; })
+                .filter(function(pid) { return pid !== null && pid !== id && state.players[pid]; })
+                .map(function(pid) { return state.players[pid]; });
+
+            var html = '<div style="font-size:12px;color:#94a3b8;">¿Asistencia? (Opcional)</div>';
+            html += '<button type="button" class="action-btn" onclick="finishGoal(-1)">Sin asistencia</button>';
+            html += onCourt.map(function(p) {
+                return '<button type="button" class="action-btn blue" onclick="finishGoal(' + p.id + ')">' + p.name + '</button>';
+            }).join('');
+            document.getElementById('goalModalBody').innerHTML = html;
+        }
+
+        function finishGoal(assistId) {
+            var scorerName = null;
+            var assistName = null;
+            if (pendingScorerId !== null && pendingScorerId >= 0) {
+                state.players[pendingScorerId].goals++;
+                scorerName = state.players[pendingScorerId].name;
+            }
+            if (assistId !== null && assistId >= 0) {
+                state.players[assistId].assists++;
+                assistName = state.players[assistId].name;
+            }
+            pendingScorerId = null;
+            closeModal('goalModal');
+            save();
+            renderLive();
+            toast('¡Gol de C.D.V. B!', '#059669');
+            sendGoalToWhatsApp('C.D.V. B', scorerName, assistName, null);
+        }
+
+        /* ACCIONES POR JUGADORA */
+        function openPlayerAction(posKey) {
+            var pid = state.slots[posKey];
+            if (pid === null) return;
+            activePlayerId = pid;
+            var p = state.players[pid];
+            document.getElementById('actionTitle').textContent = posKey + ' • ' + p.name;
+            var html = '';
+            if (posKey === 'PO') {
+                html += '<button type="button" class="action-btn blue" onclick="doSave()">🧤 Parada (+1) — Total: ' + p.saves + '</button>';
+            }
+            html +=
+                '<button type="button" class="action-btn yellow" onclick="doYellow()">🟨 Amarilla (2 = exclusión 2\')</button>' +
+                '<button type="button" class="action-btn red" onclick="doExclusion()">⏱️ Exclusión 2\' (3 = EXP)</button>' +
+                '<button type="button" class="action-btn green" onclick="doPenaltyChoice()">🎯 Penalti (7m)</button>' +
+                '<button type="button" class="action-btn" onclick="doSubMenu(\'' + posKey + '\')">🔄 Cambio por banquillo</button>';
+            document.getElementById('actionBody').innerHTML = html;
+            document.getElementById('actionModal').classList.add('open');
+        }
+        function doSave() {
+            state.players[activePlayerId].saves++;
+            closeModal('actionModal');
+            save(); renderLive();
+            toast('Parada registrada', '#0284c7');
+        }
+        function doYellow() {
+            var p = state.players[activePlayerId];
+            p.yellow++;
+            if (p.yellow >= 2) {
+                p.yellow = 0;
+                p.exclusions++;
+                p.exclTimer = EXCL_SEC;
+                if (p.exclusions >= 3) p.expelled = true;
+                toast('2 amarillas = Exclusión 2\' a ' + p.name, '#dc2626');
+            } else {
+                toast('Amarilla a ' + p.name, '#eab308');
+            }
+            closeModal('actionModal');
+            save(); renderLive();
+        }
+        function doExclusion() {
+            var p = state.players[activePlayerId];
+            p.exclusions++;
+            p.exclTimer = EXCL_SEC;
+            if (p.exclusions >= 3) {
+                p.expelled = true;
+                toast('3ª exclusión = EXPULSADA: ' + p.name, '#dc2626');
+            } else {
+                toast('Exclusión 2\' a ' + p.name, '#dc2626');
+            }
+            closeModal('actionModal');
+            save(); renderLive();
+        }
+        function doPenaltyChoice() {
+            document.getElementById('actionBody').innerHTML =
+                '<button type="button" class="action-btn green" onclick="doPenalty(true)">✅ Gol de 7m (suma al marcador)</button>' +
+                '<button type="button" class="action-btn red" onclick="doPenalty(false)">❌ Fallo de 7m (estadística)</button>';
+        }
+        function doPenalty(scored) {
+            var p = state.players[activePlayerId];
+            if (scored) {
+                p.p7Goals++;
+                p.goals++;
+                toast('¡Gol de 7m!', '#059669');
+            } else {
+                p.p7Miss++;
+                toast('7m fallado', '#f59e0b');
+            }
+            closeModal('actionModal');
+            save(); renderLive();
+            if (scored) sendGoalToWhatsApp('C.D.V. B', p.name, null, 'Tipo: Penalti (7m)');
+        }
+        function doSubMenu(posKey) {
+            var onCourt = Object.keys(state.slots).map(function(k) { return state.slots[k]; });
+            var bench = state.players.filter(function(p) {
+                return !p.nc && !p.expelled && onCourt.indexOf(p.id) === -1;
+            });
+            document.getElementById('actionBody').innerHTML =
+                '<div style="font-size:12px;color:#94a3b8;">Elige jugadora del banquillo para ' + posKey + ':</div>' +
+                bench.map(function(p) {
+                    return '<button type="button" class="action-btn" onclick="applySub(\'' + posKey + '\',' + p.id + ')">' + p.name + '</button>';
+                }).join('');
+        }
+        function applySub(posKey, newId) {
+            state.slots[posKey] = newId;
+            closeModal('actionModal');
+            save(); renderLive();
+            toast('Cambio realizado', '#059669');
+        }
+
+        /* =========================================================
+           OPCIONES: GUARDAR, SIGUIENTE JORNADA, HISTORIAL Y TEMPORADA
+           ========================================================= */
+        function toggleDocs(ev) {
+            ev.stopPropagation();
+            document.getElementById('docsMenu').classList.toggle('hidden');
+        }
+        document.addEventListener('click', function() {
+            var m = document.getElementById('docsMenu');
+            if (m) m.classList.add('hidden');
+        });
+
+        function saveAndNextMatchday() {
+            try {
+                if (timerId) { clearInterval(timerId); timerId = null; }
+                state.running = false;
+            } catch (e) {}
+
+            var m = document.getElementById('docsMenu');
+            if (m) m.classList.add('hidden');
+            closeModal('goalModal');
+            closeModal('actionModal');
+            closeModal('historyModal');
+            closeModal('seasonModal');
+
+            var nextDay = (parseInt(state.matchday, 10) || 1) + 1;
+
+            try {
+                var playersSnapshot = state.players.map(function(p) {
+                    return {
+                        name: p.name, nc: p.nc, secPlayed: p.secPlayed || 0,
+                        goals: p.goals || 0, assists: p.assists || 0,
+                        yellow: p.yellow || 0, exclusions: p.exclusions || 0,
+                        p7Miss: p.p7Miss || 0, p7Goals: p.p7Goals || 0, saves: p.saves || 0
+                    };
+                });
+                matchHistory.unshift({
+                    matchday: state.matchday,
+                    date: state.date,
+                    rival: state.rival,
+                    cdv: totalCDVGoals(),
+                    rivalScore: state.rivalScore,
+                    players: playersSnapshot
+                });
+                saveHistory();
+            } catch (e) {}
+
+            state = createState(nextDay);
+            state.screen = 'setup';
+            try { save(); } catch (e) {}
+
+            document.getElementById('liveScreen').classList.add('hidden');
+            document.getElementById('statsScreen').classList.add('hidden');
+            document.getElementById('setupScreen').classList.remove('hidden');
+
+            selectedSlot = 'PO';
+            renderSetup();
+            var sc = document.querySelector('.setup-scroll');
+            if (sc) sc.scrollTop = 0;
+
+            toast('Guardado. Listo para Jornada ' + nextDay, '#059669');
+        }
+
+        function computeSeasonTotals() {
+            var map = {};
+            ROSTER.forEach(function(name) {
+                map[name] = { name: name, pj: 0, secPlayed: 0, goals: 0, assists: 0, yellow: 0, exclusions: 0, p7Miss: 0, p7Goals: 0, saves: 0 };
+            });
+            matchHistory.forEach(function(h) {
+                if (!h.players) return;
+                h.players.forEach(function(p) {
+                    var t = map[p.name];
+                    if (!t) return;
+                    if (!p.nc) t.pj += 1;
+                    t.secPlayed += (p.secPlayed || 0);
+                    t.goals += (p.goals || 0);
+                    t.assists += (p.assists || 0);
+                    t.yellow += (p.yellow || 0);
+                    t.exclusions += (p.exclusions || 0);
+                    t.p7Miss += (p.p7Miss || 0);
+                    t.p7Goals += (p.p7Goals || 0);
+                    t.saves += (p.saves || 0);
+                });
+            });
+            return ROSTER.map(function(name) { return map[name]; });
+        }
+
+        function openSeasonModal() {
+            var m = document.getElementById('docsMenu');
+            if (m) m.classList.add('hidden');
+            var totals = computeSeasonTotals();
+            document.getElementById('seasonTableBody').innerHTML = totals.map(function(t) {
+                return '<tr>' +
+                    '<td>' + t.pj + '</td>' +
+                    '<td>' + fmt(t.secPlayed) + '</td>' +
+                    '<td>' + t.goals + '</td>' +
+                    '<td>' + t.assists + '</td>' +
+                    '<td>' + t.yellow + '</td>' +
+                    '<td>' + t.exclusions + '</td>' +
+                    '<td>' + t.p7Miss + '/' + t.p7Goals + '</td>' +
+                    '<td>' + t.saves + '</td>' +
+                    '<td class="name-col">' + t.name + '</td>' +
+                '</tr>';
+            }).join('');
+            document.getElementById('seasonModal').classList.add('open');
+        }
+
+        function downloadSeasonCSV() {
+            var totals = computeSeasonTotals();
+            var rows = [['JUGADORA','PJ','MIN','GOLES','ASISTENCIAS','AMARILLAS','EXCLUSIONES','7M FALLADOS','7M ANOTADOS','PARADAS']];
+            totals.forEach(function(t) {
+                rows.push([t.name, t.pj, fmt(t.secPlayed), t.goals, t.assists, t.yellow, t.exclusions, t.p7Miss, t.p7Goals, t.saves]);
+            });
+            var csv = '\uFEFF' + rows.map(function(r) { return r.join(';'); }).join('\r\n');
+            var blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = url;
+            a.download = 'CDV_B_Estadisticas_Temporada.csv';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            toast('CSV de temporada descargado', '#0284c7');
+        }
+
+        function openHistoryModal() {
+            var body = document.getElementById('historyBody');
+            var html = '<button type="button" class="action-btn blue" style="text-align:center;" onclick="closeModal(\'historyModal\');openSeasonModal();">📈 Ver Acumulado de Temporada</button>';
+            if (matchHistory.length === 0) {
+                html += '<div style="font-size:12px;color:#94a3b8;text-align:center;padding:8px 0;">Sin partidos guardados aún.</div>';
+            } else {
+                html += matchHistory.map(function(h) {
+                    return '<div style="background:#1e293b;padding:8px 10px;border-radius:8px;display:flex;justify-content:space-between;">' +
+                        '<span style="font-size:12px;font-weight:800;">J' + h.matchday + ' vs ' + h.rival + '</span>' +
+                        '<span style="font-size:13px;font-weight:900;color:#fde68a;">' + h.cdv + ' - ' + h.rivalScore + '</span>' +
+                    '</div>';
+                }).join('');
+            }
+            body.innerHTML = html;
+            document.getElementById('historyModal').classList.add('open');
+        }
+
+        function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+
+        window.onload = function() {
+            state = load();
+            matchHistory = loadHistory();
+            applyScreen();
+            if (state.screen === 'live') renderLive();
+            else if (state.screen === 'stats') renderStats();
+            else renderSetup();
+        };
+    </script>
+</body>
+</html>
