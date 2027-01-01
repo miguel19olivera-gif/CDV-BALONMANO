@@ -1503,13 +1503,7 @@ if ('serviceWorker' in navigator) {
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js')
-      .then(registration => {
-        console.log('CDV BALONMANO: aplicación preparada', registration.scope);
-      })
-      .catch(error => {
-        console.error('Error al registrar la aplicación:', error);
-      });
+    navigator.serviceWorker.register('./sw.js');
   });
 }
 </script>
